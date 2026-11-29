@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'error-container': '#93000a', 'tertiary': '#4edea3', 'on-primary-fixed-variant': '#004395', 'secondary-container': '#3131c0', 'surface-container-lowest': '#070e1d', 'surface-container-highest': '#2e3545', 'on-secondary-container': '#b0b2ff', 'on-error': '#690005', 'on-primary': '#002e6a', 'error': '#ffb4ab', 'primary-fixed-dim': '#adc6ff', 'on-surface': '#dce2f7', 'on-background': '#dce2f7', 'on-primary-container': '#00285d', 'on-secondary-fixed-variant': '#2f2ebe', 'secondary': '#c0c1ff', 'surface': '#0c1322', 'surface-dim': '#0c1322', 'on-secondary': '#1000a9', 'secondary-fixed': '#e1e0ff', 'on-tertiary-container': '#00311f', 'tertiary-container': '#00a572', 'background': '#0c1322', 'surface-bright': '#323949', 'secondary-fixed-dim': '#c0c1ff', 'inverse-surface': '#dce2f7', 'surface-variant': '#2e3545', 'surface-container': '#191f2f', 'on-tertiary-fixed-variant': '#005236', 'tertiary-fixed-dim': '#4edea3', 'inverse-primary': '#005ac2', 'surface-container-high': '#232a3a', 'outline': '#8c909f', 'on-tertiary-fixed': '#002113', 'on-surface-variant': '#c2c6d6', 'on-primary-fixed': '#001a42', 'primary-fixed': '#d8e2ff', 'surface-container-low': '#141b2b', 'on-error-container': '#ffdad6', 'surface-tint': '#adc6ff', 'tertiary-fixed': '#6ffbbe', 'on-tertiary': '#003824', 'primary': '#adc6ff', 'primary-container': '#4d8eff', 'outline-variant': '#424754', 'inverse-on-surface': '#293040', 'on-secondary-fixed': '#07006c' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-md': '1rem', 'space-lg': '1.5rem', 'margin-mobile': '1rem', 'space-xl': '2.5rem', 'gutter-mobile': '0.75rem', 'margin': '2rem', 'space-sm': '0.5rem', 'gutter': '1.5rem', 'space-xs': '0.25rem' }, fontFamily: { 'body-md': ['Inter'], 'headline-md': ['Plus Jakarta Sans'], 'headline-xl': ['Plus Jakarta Sans'], 'headline-lg-mobile': ['Plus Jakarta Sans'], 'code-sm': ['JetBrains Mono'], 'title-md': ['Plus Jakarta Sans'], 'body-sm': ['Inter'], 'body-lg': ['Inter'], 'headline-xl-mobile': ['Plus Jakarta Sans'], 'headline-lg': ['Plus Jakarta Sans'], 'label-md': ['Inter'], 'headline-sm': ['Plus Jakarta Sans'], 'title-sm': ['Plus Jakarta Sans'], 'label-sm': ['Inter'] }, fontSize: { 'body-md': ['14px', { 'lineHeight': '22px', 'fontWeight': '400' }], 'headline-md': ['24px', { 'lineHeight': '32px', 'fontWeight': '600' }], 'headline-xl': ['40px', { 'lineHeight': '48px', 'fontWeight': '700' }], 'headline-lg-mobile': ['24px', { 'lineHeight': '32px', 'fontWeight': '600' }], 'code-sm': ['12px', { 'lineHeight': '16px', 'fontWeight': '400' }], 'title-md': ['16px', { 'lineHeight': '24px', 'fontWeight': '600' }], 'body-sm': ['13px', { 'lineHeight': '18px', 'fontWeight': '400' }], 'body-lg': ['16px', { 'lineHeight': '26px', 'fontWeight': '400' }], 'headline-xl-mobile': ['30px', { 'lineHeight': '36px', 'fontWeight': '700' }], 'headline-lg': ['32px', { 'lineHeight': '40px', 'fontWeight': '600' }], 'label-md': ['12px', { 'lineHeight': '16px', 'fontWeight': '500' }], 'headline-sm': ['20px', { 'lineHeight': '28px', 'fontWeight': '600' }], 'title-sm': ['14px', { 'lineHeight': '20px', 'fontWeight': '600' }], 'label-sm': ['11px', { 'lineHeight': '14px', 'fontWeight': '600' }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#0c1322;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_16px_rgba(0,0,0,0.4)]"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="NexaFlow AI Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrBvzWVHTuV954G-aW39jQenDr7R70EzRj2Gajuz5yx1ZZJCfkCfeHl68RssQnjTN7D_ZMuk5ViFEGfNIwatNgzxxQptM0TbkLNZ5ZCzv2gisZiUCZg6fMb_zubeMcNYIHH2F2wijcwEti2YlHh4WOF0bWSMQJANtvyIplcarzgVfIsZ_O31iIyMWejvdNGk5cdIYZMhaB7kCuWo0Bk3oxydn6bNDX6-fp75PK1S26s_Sw"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-title-sm text-title-sm text-on-surface tracking-tight truncate">NexaFlow AI</span></div><div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span><span class="font-label-sm text-label-sm text-tertiary font-code-sm truncate">Autonomous Platform active</span></div></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><span class="font-title-sm text-title-sm text-on-surface-variant hidden xs:inline">Overview</span><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-outline-variant/30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7PIjZcJ2kZs5XI3_XyAQjSg21rzuYkIHbT_AlZRxoq4Sz8WYQPakYWw5egOccVGm1zR70trvnzpAS3nm0bogNEz2DYVeUNYLRPrJkXFgCuZGUisxcimEhasKGDM-RsJiGny1053MN8BnJqjtVu_g3Nmy7tM8IAJdKnd0H31P4vu0uyHGwmRCvNf25_D882g0byv3ZdWrVDxKRs7TxPO6n2a7cV4rQKpEkTSp4EIif"/></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin-mobile pb-space-xl gap-space-lg">
+<!-- Subtle Ambient Glow Orbs behind Hero -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-12 -left-16 w-56 h-56 bg-primary-container/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-20 -right-20 w-64 h-64 bg-tertiary/10 rounded-full blur-3xl pointer-events-none"></div>
+<!-- 1. Hero Section -->
+<section class="flex flex-col gap-space-md pt-space-md relative z-10">
+<!-- Eyebrow Pill -->
+<div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full bg-surface-container-high/90 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">Next-Gen Autonomous Operations</span>
+</div>
+<!-- Headline & Subheadline -->
+<div class="flex flex-col gap-space-xs">
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface tracking-tight">
+          Automate Complex Business Workflows in <span class="bg-gradient-to-r from-primary-fixed-dim via-primary to-tertiary bg-clip-text text-transparent">Plain English</span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mt-1">
+          Turn natural language prompts into production-grade multi-agent automations with enterprise security and human-in-the-loop approvals. Zero code required.
+        </p>
+</div>
+<!-- Hero Call-to-Actions -->
+<div class="flex flex-col sm:flex-row gap-space-sm pt-space-xs">
+<button class="w-full flex items-center justify-center gap-space-xs min-h-[48px] px-space-lg rounded-xl bg-gradient-to-r from-primary-container to-secondary-container text-on-primary font-title-sm text-title-sm shadow-[0_8px_24px_rgba(77,142,255,0.35)] active:scale-[0.98] transition-transform" id="heroStartTrialBtn" type="button">
+<span>Start Free Trial</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<button class="w-full flex items-center justify-center gap-space-xs min-h-[48px] px-space-lg rounded-xl bg-surface-container-high text-on-surface font-title-sm text-title-sm active:bg-surface-variant transition-colors shadow-sm" id="heroWatchDemoBtn" type="button">
+<span class="material-symbols-outlined text-[20px] text-primary">play_circle</span>
+<span>Watch 2-Min Demo</span>
+</button>
+</div>
+<!-- Social Proof Snippet -->
+<div class="flex flex-wrap items-center gap-3 pt-space-xs">
+<div class="flex -space-x-2 overflow-hidden items-center">
+<img class="inline-block h-8 w-8 rounded-full object-cover" data-alt="Professional enterprise operations director headshot looking confident in high-tech modern office ambient dark slate tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIpZPVd-QIS_oJT7h7_eJ4_BUw4inxtZSo0BWNMzyVz8vdpJDpw-uXpR_nZR77jRCx9ppvwtZVPIYv3XGX2wT_Vs0-vYYXN9EGrhC93Da158PA1BkSLcxWEToSFeA2cQJMnCG5WUdewPkVVZvPWsUend8rHNuNiveSa355wPCH9pB8wOsjJye_Ar-dwxPwN_D9f6axcZYWjAkH7mPgQ3O3GGTBJcY3ox4cJQSjDGsJ"/>
+<img class="inline-block h-8 w-8 rounded-full object-cover" data-alt="Startup founder woman technology leader smiling headshot against subtle indigo workspace light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBObBVuTKXUiQkWwo104Jb0DYHAi2RiT2yugP6X0VbZwk1PECsPE0tuiuDM1FmqRcy_xPEvdOuPZwOY4vLhmhFC49s--t3BHENU234ItSEog4bnLmvAjwY_-cwe8MdiiRT0qJnapmwo00By2gETpefOkI2vxGfuHEus_cSVdOeKRQden1W76H0usrp826hX4p2sREFzNsKmUmrxxQoMb1u81ws-_yVUgczA2VHkg-v6"/>
+<img class="inline-block h-8 w-8 rounded-full object-cover" data-alt="Senior software engineer team lead portrait in contemporary tech studio with warm rim lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNmDU3_1on8p1w4f_hPtOPaaOshYC-VGgDJG0L0nidi6ntHcLwFZv22lpjXluxliRiQUj8BJ9zoUO9yMqoN8na4Ymm7fJYIrpUaeVbI7Ph9pSCvMvTZtdU85CMpQ0VJTHbze09kQG0rB87qf4Kir7LEEIEcsp8S-L4cn-ssuDKf-nsWpMWN3RLRl0H3VL-xKjxKm_F5oC-rrTEe6vc2RRwiLkzkNj0fWjTTigMRfYI"/>
+<div class="flex items-center justify-center h-8 w-8 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+            +450
+          </div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<div class="flex text-amber-400">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">4.9/5</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Trusted by fast-growing enterprises &amp; HR teams</span>
+</div>
+</div>
+</section>
+</div>
+<!-- 2. Interactive Natural Language Workflow Synthesis Demo Card -->
+<section class="flex flex-col w-full rounded-2xl bg-surface-container p-space-md shadow-xl gap-space-md">
+<!-- Header of simulation card -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">psychology</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Instant Workflow Synthesis</span>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-container/30 text-tertiary font-label-sm text-label-sm font-code-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>
+<span>LIVE SIMULATION</span>
+</div>
+</div>
+<!-- Natural Language Input Mock -->
+<div class="flex flex-col gap-1.5 p-3 rounded-xl bg-surface-container-lowest">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">auto_awesome</span>
+          Natural Language Prompt
+        </span>
+<span class="font-code-sm text-outline">Synthesized</span>
+</div>
+<p class="font-code-sm text-code-sm text-primary-fixed-dim leading-snug">
+        “Every day at 6 PM, read employee attendance Excel, calculate overtime &amp; absentees, generate audit report, and draft HR email for approval.”
+      </p>
+</div>
+<!-- Generated Workflow Graph Sequence (Mobile Vertical Node Pipeline) -->
+<div class="flex flex-col gap-2 relative">
+<!-- Node 1: Scheduled CRON Trigger -->
+<div class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-high transition-transform duration-200 hover:scale-[1.01]">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Trigger: Daily CRON</span>
+<span class="font-label-sm text-label-sm font-code-sm text-tertiary bg-tertiary-container/20 px-1.5 py-0.5 rounded">0 18 * * *</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Runs daily at 18:00 UTC+5:30</span>
+</div>
+</div>
+<!-- Connector line -->
+<div class="w-0.5 h-3 bg-outline-variant/40 ml-7 rounded-full self-start"></div>
+<!-- Node 2: Excel Parser -->
+<div class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-high transition-transform duration-200 hover:scale-[1.01]">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-tertiary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">table_chart</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Excel Parser &amp; Sanitizer</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-code-sm">OpenPyXL Engine</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ingests .xlsx rosters, strips PII anomalies</span>
+</div>
+</div>
+<!-- Connector line -->
+<div class="w-0.5 h-3 bg-outline-variant/40 ml-7 rounded-full self-start"></div>
+<!-- Node 3: AI Analytics Engine -->
+<div class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-high transition-transform duration-200 hover:scale-[1.01]">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">smart_toy</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface truncate">AI Absentee Analytics</span>
+<span class="font-label-sm text-label-sm font-code-sm text-primary bg-primary-container/20 px-1.5 py-0.5 rounded">NexaCore-v4</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Computes overtime, shift gaps &amp; trends</span>
+</div>
+</div>
+<!-- Connector line -->
+<div class="w-0.5 h-3 bg-outline-variant/40 ml-7 rounded-full self-start"></div>
+<!-- Node 4: Mandatory Human Approval Gate -->
+<div class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-high shadow-sm transition-transform duration-200 hover:scale-[1.01]">
+<div class="w-8 h-8 rounded-lg bg-amber-500/20 flex items-center justify-center text-amber-400 flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface truncate flex items-center gap-1.5">
+<span>Human Approval Gate</span>
+</span>
+<span class="font-label-sm text-label-sm font-code-sm text-amber-400 bg-amber-400/10 px-1.5 py-0.5 rounded">Intervention</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Waits for 1-tap review from HR Operations</span>
+</div>
+</div>
+<!-- Connector line -->
+<div class="w-0.5 h-3 bg-outline-variant/40 ml-7 rounded-full self-start"></div>
+<!-- Node 5: Email Dispatcher -->
+<div class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-high transition-transform duration-200 hover:scale-[1.01]">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-secondary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Executive Dispatch &amp; PDF</span>
+<span class="font-label-sm text-label-sm text-tertiary font-code-sm">SMTP / SES</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Attaches signed audit summary sheet</span>
+</div>
+</div>
+</div>
+<!-- Micro Metric synthesis speed tag -->
+<div class="flex items-center justify-between pt-1 px-1 text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">bolt</span>
+<span class="font-code-sm text-code-sm text-tertiary font-medium">Generated in 1.4s</span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">0 Lines of Code</span>
+</div>
+</section>
+<!-- 3. Key Capabilities Matrix (Mobile 2x2 Grid) -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-semibold">Autonomous Core</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Enterprise Engine Capabilities</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-space-xs">
+<!-- Card A -->
+<div class="flex flex-col p-space-md rounded-2xl bg-surface-container-low shadow-sm gap-space-xs">
+<div class="w-10 h-10 rounded-xl bg-primary-container/20 flex items-center justify-center text-primary mb-1">
+<span class="material-symbols-outlined text-[22px]">smart_toy</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface">AI Agent Builder</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Natural language agent generation with strict token sandboxing and granular permission guards.
+        </p>
+<div class="mt-2 inline-flex items-center gap-1 text-primary font-label-sm text-label-sm font-semibold">
+<span>Explore Agents</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</div>
+</div>
+<!-- Card B -->
+<div class="flex flex-col p-space-md rounded-2xl bg-surface-container-low shadow-sm gap-space-xs">
+<div class="w-10 h-10 rounded-xl bg-amber-500/20 flex items-center justify-center text-amber-400 mb-1">
+<span class="material-symbols-outlined text-[22px]">verified_user</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface">Human-in-the-Loop Safety</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Zero unauthorized live actions. 1-tap mobile reviews for salary adjustments, invoices, and sensitive records.
+        </p>
+<div class="mt-2 inline-flex items-center gap-1 text-amber-400 font-label-sm text-label-sm font-semibold">
+<span>Safe Guards</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</div>
+</div>
+<!-- Card C -->
+<div class="flex flex-col p-space-md rounded-2xl bg-surface-container-low shadow-sm gap-space-xs">
+<div class="w-10 h-10 rounded-xl bg-tertiary-container/30 flex items-center justify-center text-tertiary mb-1">
+<span class="material-symbols-outlined text-[22px]">hub</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface">60+ Prebuilt Recipes</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Plug-and-play recipes for payroll reconciliation, ticketing triage, lead enrichment, and vendor billing.
+        </p>
+<div class="mt-2 inline-flex items-center gap-1 text-tertiary font-label-sm text-label-sm font-semibold">
+<span>Browse Library</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</div>
+</div>
+<!-- Card D -->
+<div class="flex flex-col p-space-md rounded-2xl bg-surface-container-low shadow-sm gap-space-xs">
+<div class="w-10 h-10 rounded-xl bg-secondary-container/30 flex items-center justify-center text-secondary mb-1">
+<span class="material-symbols-outlined text-[22px]">healing</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface">Self-Healing Engine</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Automatic retry backoffs, API schema reconciliation, and immutable tamper-proof audit trails.
+        </p>
+<div class="mt-2 inline-flex items-center gap-1 text-secondary font-label-sm text-label-sm font-semibold">
+<span>Reliability SLA</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Feature Inset (Image placeholder with data-alt) -->
+<div class="flex flex-col w-full rounded-2xl overflow-hidden bg-surface-container shadow-lg">
+<div class="relative w-full h-44 bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Futuristic dark-themed business intelligence operations command dashboard showing autonomous AI workflows, node graphs, analytics charts with glowing emerald and electric cobalt blue accents in cinematic enterprise quality" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMy53yL6quYhachMPfGli_1agZ4M6w-N25jkxUf3aLGYqj5JNZ-_NuNQvdW5kH8szhmOAqMDyI80Ndvp3NEhFsyywdC6-C4yWGcrYOu790JbFMt6--R9go7LucQ2lNsmpaF-SgRrYVDkmoxZaXrqvU9EMo_dZCCX0z_8SjwpgVnjiU3n5DhiudmylzjlVpeyi_hsAUkQAve0CttEmf_FSv0bKSfADYQFcElRC5JFkj"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/40 to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md">
+<span class="material-symbols-outlined text-[14px] text-tertiary">security</span>
+<span class="font-code-sm text-code-sm text-on-surface">SOC2 Type II &amp; ISO 27001 Ready</span>
+</div>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-1">
+<span class="font-title-sm text-title-sm text-on-surface">Real-Time Autonomous Oversight</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Monitor active agents, review human intervention queues, and revoke credentials in single-tap immediacy.
+      </p>
+</div>
+</div>
+<!-- 4. Quick Social Proof & ROI Stats Grid -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-widest font-semibold">Tangible Impact</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Engineered for Rapid ROI</h2>
+</div>
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<!-- Stat 1 -->
+<div class="flex flex-col p-space-md rounded-2xl bg-surface-container shadow-sm">
+<div class="flex items-center justify-between mb-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-bold">85%</span>
+<span class="material-symbols-outlined text-[18px] text-primary">hourglass_bottom</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Manual Hours Saved</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Eliminates repetitive data-entry chores</span>
+</div>
+<!-- Stat 2 -->
+<div class="flex flex-col p-space-md rounded-2xl bg-surface-container shadow-sm">
+<div class="flex items-center justify-between mb-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-tertiary font-bold">99.9%</span>
+<span class="material-symbols-outlined text-[18px] text-tertiary">task_alt</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Execution Accuracy</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Deterministic schema enforcement</span>
+</div>
+<!-- Stat 3 -->
+<div class="flex flex-col p-space-md rounded-2xl bg-surface-container shadow-sm">
+<div class="flex items-center justify-between mb-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-secondary font-bold">₹0</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">code_off</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Zero-Code Setup</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">No dev backlog dependency</span>
+</div>
+<!-- Stat 4 -->
+<div class="flex flex-col p-space-md rounded-2xl bg-surface-container shadow-sm">
+<div class="flex items-center justify-between mb-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-bold">&lt; 5m</span>
+<span class="material-symbols-outlined text-[18px] text-primary">rocket_launch</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Time to 1st Agent</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">From idea to live automated flow</span>
+</div>
+</div>
+</section>
+<!-- 5. Bottom Call-to-Action Card -->
+<section class="flex flex-col w-full p-space-lg rounded-2xl bg-surface-container-high shadow-2xl relative overflow-hidden gap-space-md">
+<!-- Ambient back-glow -->
+<div class="absolute -right-10 -bottom-10 w-44 h-44 bg-primary-container/20 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex flex-col gap-1.5 relative z-10">
+<div class="flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+<span class="uppercase tracking-wider font-semibold">Immediate Activation</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+        Ready to Put Your Business on Autopilot?
+      </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Build your first agent in under 5 minutes. No credit card required. Free tier includes 1,000 monthly executions.
+      </p>
+</div>
+<!-- Email Input Form -->
+<form class="flex flex-col gap-space-xs relative z-10" id="ctaLeadForm" onsubmit="event.preventDefault(); window.handleLeadSubmit();">
+<div class="flex flex-col w-full">
+<label class="font-label-sm text-label-sm text-on-surface-variant mb-1" for="workEmail">Work Email Address</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline text-[20px]">mail</span>
+<input class="w-full min-h-[48px] pl-10 pr-4 rounded-xl bg-surface-container-lowest text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" id="workEmail" name="email" placeholder="alex@company.com" required="" type="email"/>
+</div>
+</div>
+<button class="w-full flex items-center justify-center gap-space-xs min-h-[48px] px-space-lg rounded-xl bg-gradient-to-r from-primary-container to-secondary-container text-on-primary font-title-sm text-title-sm shadow-[0_8px_24px_rgba(77,142,255,0.35)] active:scale-[0.98] transition-transform mt-1" type="submit">
+<span>Get Started Free</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<div class="hidden items-center gap-2 p-2 rounded-lg bg-tertiary-container/30 text-tertiary font-body-sm text-body-sm mt-1" id="ctaSuccessMessage">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>Magic link dispatched! Check your inbox.</span>
+</div>
+</form>
+<div class="flex items-center justify-center gap-1 text-center relative z-10 pt-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Already using NexaFlow?</span>
+<a class="font-body-sm text-body-sm text-primary font-semibold hover:underline" href="#">Sign In</a>
+</div>
+</section>
+</div>
+<script>
+  window.handleLeadSubmit = function() {
+    var emailInput = document.getElementById('workEmail');
+    var successMsg = document.getElementById('ctaSuccessMessage');
+    if (emailInput && emailInput.value) {
+      if (successMsg) {
+        successMsg.classList.remove('hidden');
+        successMsg.classList.add('flex');
+      }
+      emailInput.disabled = true;
+    }
+  };
+
+  document.addEventListener('DOMContentLoaded', function() {
+    var startBtn = document.getElementById('heroStartTrialBtn');
+    var demoBtn = document.getElementById('heroWatchDemoBtn');
+    var emailInput = document.getElementById('workEmail');
+
+    if (startBtn && emailInput) {
+      startBtn.addEventListener('click', function() {
+        emailInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        emailInput.focus();
+      });
+    }
+
+    if (demoBtn) {
+      demoBtn.addEventListener('click', function() {
+        alert('Simulation video walkthrough launching. Preparing live telemetry canvas...');
+      });
+    }
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-low/90 backdrop-blur-xl shadow-[0_-4px_24px_rgba(0,0,0,0.5)]" data-active-classes="text-primary"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] transition-colors text-primary" data-path="overview" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-label-sm text-label-sm mt-0.5">Overview</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="workflows" href="#"><span class="material-symbols-outlined text-[22px]">account_tree</span><span class="font-label-sm text-label-sm mt-0.5">Workflows</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface relative" data-path="approvals" href="#"><span class="material-symbols-outlined text-[22px]">verified_user</span><span class="font-label-sm text-label-sm mt-0.5">Approvals</span><span class="absolute top-1 right-2 w-2 h-2 rounded-full bg-tertiary"></span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="product-catalog" href="#"><span class="material-symbols-outlined text-[22px]">deployed_code</span><span class="font-label-sm text-label-sm mt-0.5">Product</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="pricing-plans" href="#"><span class="material-symbols-outlined text-[22px]">payments</span><span class="font-label-sm text-label-sm mt-0.5">Pricing</span></a></div></nav></body></html>

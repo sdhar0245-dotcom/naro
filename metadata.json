@@ -1,0 +1,6 @@
+{
+  "name": "NexaFlow AI",
+  "description": "Enterprise autonomous workflow automation platform with multi-agent synthesis, visual pipeline orchestration, human-in-the-loop approvals, and live execution telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

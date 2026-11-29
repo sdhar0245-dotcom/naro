@@ -1,0 +1,434 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'error-container': '#93000a', 'tertiary': '#4edea3', 'on-primary-fixed-variant': '#004395', 'secondary-container': '#3131c0', 'surface-container-lowest': '#070e1d', 'surface-container-highest': '#2e3545', 'on-secondary-container': '#b0b2ff', 'on-error': '#690005', 'on-primary': '#002e6a', 'error': '#ffb4ab', 'primary-fixed-dim': '#adc6ff', 'on-surface': '#dce2f7', 'on-background': '#dce2f7', 'on-primary-container': '#00285d', 'on-secondary-fixed-variant': '#2f2ebe', 'secondary': '#c0c1ff', 'surface': '#0c1322', 'surface-dim': '#0c1322', 'on-secondary': '#1000a9', 'secondary-fixed': '#e1e0ff', 'on-tertiary-container': '#00311f', 'tertiary-container': '#00a572', 'background': '#0c1322', 'surface-bright': '#323949', 'secondary-fixed-dim': '#c0c1ff', 'inverse-surface': '#dce2f7', 'surface-variant': '#2e3545', 'surface-container': '#191f2f', 'on-tertiary-fixed-variant': '#005236', 'tertiary-fixed-dim': '#4edea3', 'inverse-primary': '#005ac2', 'surface-container-high': '#232a3a', 'outline': '#8c909f', 'on-tertiary-fixed': '#002113', 'on-surface-variant': '#c2c6d6', 'on-primary-fixed': '#001a42', 'primary-fixed': '#d8e2ff', 'surface-container-low': '#141b2b', 'on-error-container': '#ffdad6', 'surface-tint': '#adc6ff', 'tertiary-fixed': '#6ffbbe', 'on-tertiary': '#003824', 'primary': '#adc6ff', 'primary-container': '#4d8eff', 'outline-variant': '#424754', 'inverse-on-surface': '#293040', 'on-secondary-fixed': '#07006c' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-md': '1rem', 'space-lg': '1.5rem', 'margin-mobile': '1rem', 'space-xl': '2.5rem', 'gutter-mobile': '0.75rem', 'margin': '2rem', 'space-sm': '0.5rem', 'gutter': '1.5rem', 'space-xs': '0.25rem' }, fontFamily: { 'body-md': ['Inter'], 'headline-md': ['Plus Jakarta Sans'], 'headline-xl': ['Plus Jakarta Sans'], 'headline-lg-mobile': ['Plus Jakarta Sans'], 'code-sm': ['JetBrains Mono'], 'title-md': ['Plus Jakarta Sans'], 'body-sm': ['Inter'], 'body-lg': ['Inter'], 'headline-xl-mobile': ['Plus Jakarta Sans'], 'headline-lg': ['Plus Jakarta Sans'], 'label-md': ['Inter'], 'headline-sm': ['Plus Jakarta Sans'], 'title-sm': ['Plus Jakarta Sans'], 'label-sm': ['Inter'] }, fontSize: { 'body-md': ['14px', { 'lineHeight': '22px', 'fontWeight': '400' }], 'headline-md': ['24px', { 'lineHeight': '32px', 'fontWeight': '600' }], 'headline-xl': ['40px', { 'lineHeight': '48px', 'fontWeight': '700' }], 'headline-lg-mobile': ['24px', { 'lineHeight': '32px', 'fontWeight': '600' }], 'code-sm': ['12px', { 'lineHeight': '16px', 'fontWeight': '400' }], 'title-md': ['16px', { 'lineHeight': '24px', 'fontWeight': '600' }], 'body-sm': ['13px', { 'lineHeight': '18px', 'fontWeight': '400' }], 'body-lg': ['16px', { 'lineHeight': '26px', 'fontWeight': '400' }], 'headline-xl-mobile': ['30px', { 'lineHeight': '36px', 'fontWeight': '700' }], 'headline-lg': ['32px', { 'lineHeight': '40px', 'fontWeight': '600' }], 'label-md': ['12px', { 'lineHeight': '16px', 'fontWeight': '500' }], 'headline-sm': ['20px', { 'lineHeight': '28px', 'fontWeight': '600' }], 'title-sm': ['14px', { 'lineHeight': '20px', 'fontWeight': '600' }], 'label-sm': ['11px', { 'lineHeight': '14px', 'fontWeight': '600' }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#0c1322;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_16px_rgba(0,0,0,0.4)]"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="NexaFlow AI Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrBvzWVHTuV954G-aW39jQenDr7R70EzRj2Gajuz5yx1ZZJCfkCfeHl68RssQnjTN7D_ZMuk5ViFEGfNIwatNgzxxQptM0TbkLNZ5ZCzv2gisZiUCZg6fMb_zubeMcNYIHH2F2wijcwEti2YlHh4WOF0bWSMQJANtvyIplcarzgVfIsZ_O31iIyMWejvdNGk5cdIYZMhaB7kCuWo0Bk3oxydn6bNDX6-fp75PK1S26s_Sw"><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-title-sm text-title-sm text-on-surface tracking-tight truncate">NexaFlow AI</span></div><div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span><span class="font-label-sm text-label-sm text-tertiary font-code-sm truncate">Autonomous Platform active</span></div></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><span class="font-title-sm text-title-sm text-on-surface-variant hidden xs:inline">Overview</span><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-outline-variant/30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7PIjZcJ2kZs5XI3_XyAQjSg21rzuYkIHbT_AlZRxoq4Sz8WYQPakYWw5egOccVGm1zR70trvnzpAS3nm0bogNEz2DYVeUNYLRPrJkXFgCuZGUisxcimEhasKGDM-RsJiGny1053MN8BnJqjtVu_g3Nmy7tM8IAJdKnd0H31P4vu0uyHGwmRCvNf25_D882g0byv3ZdWrVDxKRs7TxPO6n2a7cV4rQKpEkTSp4EIif"></div></div></header><main class="flex flex-col relative w-full pt-16 bg-surface min-h-screen pb-space-lg pb-safe"><div class="flex flex-col w-full">
+<!-- Dynamic Top Light Wave Effect -->
+<div class="relative w-full overflow-hidden px-margin-mobile pt-space-md pb-space-lg flex flex-col gap-space-lg"><div class="relative z-20 flex items-center justify-between pb-1 -mt-1"><a href="#" class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-primary transition-colors text-body-sm font-body-sm active:scale-95"><span class="material-symbols-outlined text-[18px]">arrow_back</span><span>Back to Workflows</span></a><div class="flex items-center gap-1.5 text-on-surface-variant font-code-sm text-code-sm"><span class="w-1.5 h-1.5 rounded-full bg-primary/40"></span><span class="truncate">Agent / Finance</span></div></div>
+<!-- Decorative Ambient Glow Background (CSS Gradient Only) -->
+<div class="absolute -top-16 -left-12 w-64 h-64 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-48 -right-16 w-56 h-56 bg-tertiary/10 rounded-full blur-3xl pointer-events-none"></div>
+<!-- 1. Agent Header & Mode Status -->
+<div class="relative z-10 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary/10 text-tertiary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-ping"></span>
+            Live Sync • M365 &amp; Sheets
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-code-sm text-code-sm">
+            v2.3
+          </span>
+</div>
+<!-- Quick Action Icon Toolbar -->
+<div class="flex items-center gap-1 bg-surface-container-low rounded-lg p-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95" id="btn-sync" title="Sync Source">
+<span class="material-symbols-outlined text-[18px]">sync</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95" title="Schema Mapping">
+<span class="material-symbols-outlined text-[18px]">schema</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-95" title="Execution History">
+<span class="material-symbols-outlined text-[18px]">history</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">
+          Excel &amp; Financial Intelligence Agent
+        </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Autonomous multi-sheet parser, anomaly reconciliation &amp; executive brief generator.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs pt-1">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-tertiary text-[14px]">verified</span>
+          Zero Formula Drift
+        </div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-primary text-[14px]">bolt</span>
+          Sub-100ms Inference
+        </div>
+</div>
+</div>
+<!-- 2. Ingestion Source & Live Workbook Snapshot -->
+<div class="relative z-10 flex flex-col gap-space-sm bg-surface-container rounded-xl p-space-md shadow-md">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-tertiary flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">table_view</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-sm text-title-sm text-on-surface truncate">attendance_october_v3.xlsx</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary" title="Verified Sync">cloud_done</span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">SharePoint • Corporate Operations</span>
+</div>
+</div>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container-high text-primary font-label-sm text-label-sm flex items-center gap-1 flex-shrink-0 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[15px]">swap_horiz</span>
+          Swap
+        </button>
+</div>
+<!-- Ingestion Meta Bar -->
+<div class="grid grid-cols-2 gap-space-xs p-space-xs bg-surface-container-low rounded-lg font-code-sm text-code-sm text-on-surface-variant">
+<div class="flex items-center gap-1.5 px-2 py-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>1,480 rows parsed</span>
+</div>
+<div class="flex items-center gap-1.5 px-2 py-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>18 schema cols mapped</span>
+</div>
+<div class="flex items-center gap-1.5 px-2 py-1 col-span-2">
+<span class="material-symbols-outlined text-[13px] text-tertiary">schedule</span>
+<span>Synced 12m ago • Webhook auto-ingest enabled</span>
+</div>
+</div>
+<!-- Snapshot Mobile Table Preview -->
+<div class="flex flex-col gap-space-xs mt-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Stream Sample (Parsed Stream)</span>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-0.5 cursor-pointer">
+            Inspect All <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+<div class="w-full overflow-x-auto rounded-lg bg-surface-container-low pb-1">
+<table class="w-full text-left font-body-sm text-body-sm min-w-[340px]">
+<thead>
+<tr class="bg-surface-container-high/60 text-on-surface-variant font-label-sm text-label-sm">
+<th class="py-2 px-2.5">Emp ID</th>
+<th class="py-2 px-2.5">Name</th>
+<th class="py-2 px-2.5">Hours</th>
+<th class="py-2 px-2.5">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-transparent">
+<tr class="hover:bg-surface-container-high/30 transition-colors">
+<td class="py-2 px-2.5 font-code-sm text-code-sm text-on-surface-variant">EMP-409</td>
+<td class="py-2 px-2.5 text-on-surface font-title-sm text-title-sm">Devon Vance</td>
+<td class="py-2 px-2.5 text-on-surface">10.5 hrs</td>
+<td class="py-2 px-2.5">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container/30 text-secondary font-label-sm text-label-sm whitespace-nowrap">
+                    OT +2.0h
+                  </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high/30 transition-colors">
+<td class="py-2 px-2.5 font-code-sm text-code-sm text-on-surface-variant">EMP-182</td>
+<td class="py-2 px-2.5 text-on-surface font-title-sm text-title-sm">Sora Tanaka</td>
+<td class="py-2 px-2.5 text-on-surface">7.9 hrs</td>
+<td class="py-2 px-2.5">
+<span class="px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-label-sm text-label-sm whitespace-nowrap">
+                    Normal
+                  </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high/30 transition-colors">
+<td class="py-2 px-2.5 font-code-sm text-code-sm text-on-surface-variant">EMP-304</td>
+<td class="py-2 px-2.5 text-on-surface font-title-sm text-title-sm">Marta Ramos</td>
+<td class="py-2 px-2.5 text-error">--</td>
+<td class="py-2 px-2.5">
+<span class="px-2 py-0.5 rounded-full bg-error-container/30 text-error font-label-sm text-label-sm whitespace-nowrap flex items-center gap-1 w-max">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> Missed Out
+                  </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- 3. AI Formula Computation & Natural Language Engine -->
+<div class="relative z-10 flex flex-col gap-space-sm bg-surface-container rounded-xl p-space-md shadow-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-primary-container/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">functions</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface">Formula Synthesizer</span>
+</div>
+<span class="font-code-sm text-code-sm text-tertiary">LLM Semantic Parser</span>
+</div>
+<!-- Natural Language Query Capsule -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">chat_spark</span>
+          Synthesized from Prompt:
+        </span>
+<p class="font-body-sm text-body-sm text-on-surface italic">
+          "Calculate daily overtime variance where Total_Hours &gt; 8.5 and compare against weekly rolling baseline"
+        </p>
+</div>
+<!-- Compiled Excel Formula Card -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-code-sm text-code-sm text-primary">Compiled Excel Formula</span>
+<button class="flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant text-label-sm font-label-sm active:scale-90 transition-transform" id="copy-btn">
+<span class="material-symbols-outlined text-[13px]">content_copy</span>
+<span id="copy-text">Copy</span>
+</button>
+</div>
+<div class="font-code-sm text-code-sm text-on-surface bg-surface-container-high/40 p-2 rounded overflow-x-auto select-all">
+          =IF(E2-D2&gt;TIME(8,30,0), (E2-D2)-TIME(8,30,0), 0)
+        </div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant pt-0.5">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">speed</span>
+            Executed in 85ms
+          </span>
+<span>142 records impacted</span>
+</div>
+</div>
+<!-- Calculated KPI Grid -->
+<div class="grid grid-cols-3 gap-space-xs pt-1">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Logged Hours</span>
+<span class="font-title-md text-title-md text-on-surface mt-1">1,208.5</span>
+<span class="font-label-sm text-label-sm text-tertiary mt-0.5">98.2% fill</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Overtime Accrual</span>
+<span class="font-title-md text-title-md text-on-surface mt-1">$4,820</span>
+<span class="font-label-sm text-label-sm text-secondary mt-0.5">14 flagged</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Anomaly Rate</span>
+<span class="font-title-md text-title-md text-on-surface mt-1">2.1%</span>
+<span class="font-label-sm text-label-sm text-error mt-0.5">3 in approval</span>
+</div>
+</div>
+</div>
+<!-- 4. Automated Executive Narrative & Insights Card -->
+<div class="relative z-10 flex flex-col gap-space-sm bg-surface-container rounded-xl p-space-md shadow-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-tertiary-container/30 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface">Executive Narrative Synthesis</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">
+          GPT-4o Vision
+        </span>
+</div>
+<div class="flex flex-col gap-2.5">
+<div class="flex items-start gap-2.5 p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5 flex-shrink-0">insights</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+            Engineering team logged <strong class="text-primary font-semibold">18.5h unbudgeted weekend sprints</strong> linked directly to Release v2.4 hotfixes.
+          </p>
+</div>
+<div class="flex items-start gap-2.5 p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5 flex-shrink-0">report_problem</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+            3 employees flagged with <strong class="text-error font-semibold">consecutive missing punch-outs</strong>; automatically compiled and routed to HR Review Desk.
+          </p>
+</div>
+<div class="flex items-start gap-2.5 p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-tertiary text-[18px] mt-0.5 flex-shrink-0">trending_up</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+            Overall monthly attendance rate improved <strong class="text-tertiary font-semibold">+1.4% MoM</strong> across all primary branch locations.
+          </p>
+</div>
+</div>
+<!-- Playable Audio Brief Pod -->
+<div class="mt-1 p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<button class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center flex-shrink-0 active:scale-95 transition-transform shadow-md shadow-primary/20" id="audio-toggle">
+<span class="material-symbols-outlined text-[20px]" id="audio-icon">play_arrow</span>
+</button>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface truncate">45s Executive Audio Brief</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Synthetic Executive Voiceover</span>
+</div>
+</div>
+<!-- Inline Audio Wave Graphic Simulation -->
+<div class="flex items-center gap-0.5 h-6">
+<span class="w-1 bg-primary/40 rounded-full h-3 animate-pulse"></span>
+<span class="w-1 bg-primary rounded-full h-5"></span>
+<span class="w-1 bg-primary/70 rounded-full h-4"></span>
+<span class="w-1 bg-primary rounded-full h-6 animate-pulse"></span>
+<span class="w-1 bg-primary/30 rounded-full h-2"></span>
+</div>
+</div>
+</div>
+<!-- 5. Export & Multi-Format Dispatch Settings -->
+<div class="relative z-10 flex flex-col gap-space-sm bg-surface-container rounded-xl p-space-md shadow-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-secondary-container/30 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">forward_to_inbox</span>
+</div>
+<span class="font-title-md text-title-md text-on-surface">Target Distribution Channels</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary">Ready to Fire</span>
+</div>
+<!-- Format Selection Pills -->
+<div class="grid grid-cols-2 gap-space-xs">
+<label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container-high transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-0 accent-primary cursor-pointer" type="checkbox">
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Sanitized PDF</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">248 KB formatted</span>
+</div>
+</label>
+<label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container-high transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-0 accent-primary cursor-pointer" type="checkbox">
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Cleaned CSV</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">1,480 items</span>
+</div>
+</label>
+<label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container-high transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-0 accent-primary cursor-pointer" type="checkbox">
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Slack Webhook</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">#exec-ops-daily</span>
+</div>
+</label>
+<label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container-high transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-0 accent-primary cursor-pointer" type="checkbox">
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Email Digest</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 Corporate lists</span>
+</div>
+</label>
+</div>
+<!-- Dispatch Schedule & Security -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant flex items-center gap-1 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-primary">schedule</span>
+            Schedule Routine
+          </span>
+<span class="font-code-sm text-code-sm text-on-surface">Daily @ 18:00 (Workday Close)</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant flex items-center gap-1 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-tertiary">group</span>
+            Key Recipients
+          </span>
+<span class="font-code-sm text-code-sm text-on-surface truncate max-w-[170px]">hr-ops@, cfo-audit@</span>
+</div>
+<div class="pt-1.5 flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-tertiary">lock</span>
+<span>PII Masked • 256-bit AES • SOC2 Type II Verified</span>
+</div>
+</div>
+</div>
+<!-- 6. Sticky Floating Bottom Action Dock -->
+<div class="relative z-20 flex items-center gap-space-sm pt-space-xs">
+<button class="flex-1 py-3.5 px-space-md rounded-xl bg-surface-container-high text-on-surface font-title-sm text-title-sm flex items-center justify-center gap-1.5 active:scale-98 transition-all">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+        Draft PDF
+      </button>
+<button class="flex-[2] py-3.5 px-space-md rounded-xl bg-gradient-to-r from-primary-container to-secondary-container text-on-surface font-title-sm text-title-sm flex items-center justify-center gap-2 shadow-lg shadow-primary-container/20 active:scale-98 transition-all" id="btn-dispatch">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span id="dispatch-label">Dispatch Report Now</span>
+</button>
+</div>
+<!-- Micro-interaction Notification Toast Slot -->
+<div class="fixed top-20 left-4 right-4 z-50 transform -translate-y-8 opacity-0 pointer-events-none transition-all duration-300 rounded-xl bg-surface-container-high p-space-md shadow-2xl flex items-center gap-3" id="toast">
+<div class="w-8 h-8 rounded-full bg-tertiary/20 text-tertiary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface" id="toast-title">Transmission In Progress</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="toast-msg">Worksheet parsed &amp; dispatched across Slack &amp; PDF lists.</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Copy formula micro-interaction
+  const copyBtn = document.getElementById('copy-btn');
+  const copyText = document.getElementById('copy-text');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      copyText.textContent = 'Copied!';
+      setTimeout(() => {
+        copyText.textContent = 'Copy';
+      }, 1800);
+    });
+  }
+
+  // Audio Play/Pause simulation
+  const audioToggle = document.getElementById('audio-toggle');
+  const audioIcon = document.getElementById('audio-icon');
+  let isPlaying = false;
+  if (audioToggle && audioIcon) {
+    audioToggle.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      audioIcon.textContent = isPlaying ? 'pause' : 'play_arrow';
+    });
+  }
+
+  // Dispatch Action & Toast Trigger
+  const dispatchBtn = document.getElementById('btn-dispatch');
+  const dispatchLabel = document.getElementById('dispatch-label');
+  const toast = document.getElementById('toast');
+  const syncBtn = document.getElementById('btn-sync');
+
+  function showToast(title, message) {
+    if (!toast) return;
+    document.getElementById('toast-title').textContent = title;
+    document.getElementById('toast-msg').textContent = message;
+    toast.classList.remove('-translate-y-8', 'opacity-0', 'pointer-events-none');
+    toast.classList.add('translate-y-0', 'opacity-100');
+    setTimeout(() => {
+      toast.classList.remove('translate-y-0', 'opacity-100');
+      toast.classList.add('-translate-y-8', 'opacity-0', 'pointer-events-none');
+    }, 2800);
+  }
+
+  if (dispatchBtn && dispatchLabel) {
+    dispatchBtn.addEventListener('click', () => {
+      dispatchLabel.textContent = 'Transmitting...';
+      dispatchBtn.classList.add('opacity-80');
+      setTimeout(() => {
+        dispatchLabel.textContent = 'Report Dispatched!';
+        showToast('Multi-channel Delivery Complete', '1,480 records synthesized and sent to CFO & Slack channel.');
+        setTimeout(() => {
+          dispatchLabel.textContent = 'Dispatch Report Now';
+          dispatchBtn.classList.remove('opacity-80');
+        }, 2200);
+      }, 700);
+    });
+  }
+
+  if (syncBtn) {
+    syncBtn.addEventListener('click', () => {
+      syncBtn.querySelector('span').classList.add('animate-spin');
+      setTimeout(() => {
+        syncBtn.querySelector('span').classList.remove('animate-spin');
+        showToast('Workbook Sync Active', 'Fetched latest revision (v3.2) from SharePoint.');
+      }, 1000);
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-low/90 backdrop-blur-xl shadow-[0_-4px_24px_rgba(0,0,0,0.5)]" data-active-classes="text-primary"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="overview" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-label-sm text-label-sm mt-0.5">Overview</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="workflows" href="#"><span class="material-symbols-outlined text-[22px]">account_tree</span><span class="font-label-sm text-label-sm mt-0.5">Workflows</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface relative" data-path="approvals" href="#"><span class="material-symbols-outlined text-[22px]">verified_user</span><span class="font-label-sm text-label-sm mt-0.5">Approvals</span><span class="absolute top-1 right-2 w-2 h-2 rounded-full bg-tertiary"></span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="product-catalog" href="#"><span class="material-symbols-outlined text-[22px]">deployed_code</span><span class="font-label-sm text-label-sm mt-0.5">Product</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="pricing-plans" href="#"><span class="material-symbols-outlined text-[22px]">payments</span><span class="font-label-sm text-label-sm mt-0.5">Pricing</span></a></div></nav>
+
+</body></html>

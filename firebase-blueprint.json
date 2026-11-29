@@ -1,0 +1,125 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Public-to-owner workspace operator profile stored at /users/{userId}. Does not contain PII such as email or phone.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the document ID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Operator display name.",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "jobTitle": {
+          "type": "string",
+          "description": "Organizational job title.",
+          "minLength": 0,
+          "maxLength": 80
+        },
+        "department": {
+          "type": "string",
+          "description": "Department or business unit.",
+          "minLength": 0,
+          "maxLength": 60
+        },
+        "workspaceName": {
+          "type": "string",
+          "description": "Default organization workspace.",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "photoURL": {
+          "type": "string",
+          "description": "Profile avatar URL.",
+          "minLength": 0,
+          "maxLength": 512
+        },
+        "role": {
+          "type": "string",
+          "description": "Workspace access role.",
+          "enum": ["member", "admin"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of profile creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last update."
+        }
+      },
+      "required": ["uid", "displayName", "workspaceName", "role", "createdAt", "updatedAt"]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "Strictly owner-isolated PII and security preferences stored at /users/{userId}/private/info.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified work email address.",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "phone": {
+          "type": "string",
+          "description": "Optional work contact phone.",
+          "minLength": 0,
+          "maxLength": 24
+        },
+        "hardwareKeyId": {
+          "type": "string",
+          "description": "Registered hardware signing key identifier.",
+          "minLength": 0,
+          "maxLength": 32
+        },
+        "approvalAlerts": {
+          "type": "boolean",
+          "description": "Receive push/email alerts for Human Approval Gates."
+        },
+        "slaViolationAlerts": {
+          "type": "boolean",
+          "description": "Receive alerts for SLA timeouts and error spikes."
+        },
+        "dailyDigestEmail": {
+          "type": "boolean",
+          "description": "Receive daily executive summary digest."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last private info update."
+        }
+      },
+      "required": ["uid", "email", "approvalAlerts", "slaViolationAlerts", "dailyDigestEmail", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Workspace user profile documents keyed by Firebase Auth UID."
+    },
+    "/users/{userId}/private/info": {
+      "schema": { "$ref": "#/entities/UserPrivateInfo" },
+      "description": "Owner-only PII and notification preferences subdocument."
+    }
+  }
+}
